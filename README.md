@@ -1,113 +1,151 @@
-# 🎉 Local Event & Festival Information Aggregator App
+# 🎉 Bengaluru Utsav – Local Event & Festival Information Aggregator App
+
+🌐 **Live Website:** https://superlative-basbousa-03a53f.netlify.app/
 
 ## 📌 Project Overview
 
-The **Local Event & Festival Information Aggregator App** is a web-based application designed to bring information about local events and festivals together on a single platform.
+Bengaluru Utsav is a web-based Local Event & Festival Information Aggregator App developed to bring information about local events, cultural festivals, and community activities onto a single platform.
 
-It helps users discover upcoming events happening in their city, including cultural festivals, college fests, workshops, concerts, exhibitions, sports events, and community celebrations.
+The application helps users discover upcoming events happening in Bengaluru and other cities. It provides information about cultural festivals, college fests, workshops, technical events, concerts, exhibitions, sports activities, and community celebrations.
 
-The main aim of this project is to make event discovery easier, faster, and more convenient by providing all event-related information in one place.
+The main purpose of this project is to make event discovery easier and more convenient by providing all event-related information in one centralized platform.
 
 ## 🎯 Objectives
 
 - To provide a centralized platform for discovering local events and festivals.
-- To help users find events based on categories, dates, and locations.
-- To provide detailed information about upcoming events.
-- To reduce the difficulty of searching for event information across multiple platforms.
-- To improve awareness and participation in local activities.
+- To promote Karnataka's culture, traditions, and celebrations.
+- To help users search for events based on city and category.
+- To provide information about upcoming events in an organized manner.
+- To encourage people to participate in local cultural and community activities.
+- To simplify the process of finding event-related information.
 
 ## ✨ Features
 
-- **User Registration & Login:** Secure user authentication.
-- **Event Dashboard:** View upcoming and popular events.
-- **Event Search:** Search for events by name.
-- **Category Filtering:** Explore cultural, technical, sports, music, and other events.
-- **Event Details:** View event descriptions, dates, timings, venues, and other information.
-- **Favourite Events:** Save interesting events for later.
-- **Responsive Design:** Accessible on mobile, tablet, and desktop.
-- **Admin Management:** Manage event information (if implemented).
+### 1. Home Page
+- Attractive and user-friendly interface.
+- Event search functionality.
+- Explore local events and festivals.
+- Navigation to different sections of the website.
+
+### 2. Event Exploration
+- Discover different local events.
+- Search for events.
+- Explore events based on categories.
+- View event-related information.
+
+### 3. Festival Information
+- Explore cultural festivals.
+- Discover traditional celebrations.
+- Access information about different festivals.
+
+### 4. City Switching
+- Switch between different cities.
+- Explore events based on the selected city.
+
+### 5. Event Calendar
+- View events according to dates.
+- Explore upcoming activities.
+
+### 6. Admin Panel
+- Dedicated administrator webpage.
+- Manage submitted events.
+- Approve or reject events.
+- Delete events.
+- Perform administrative operations.
 
 ## 🛠️ Technologies Used
 
-Add the technologies actually used in your project.
+This project is developed using the following web technologies:
 
-- **Frontend:** HTML, CSS, JavaScript / React.js
-- **Styling:** CSS / Tailwind CSS
-- **Backend:** Node.js / Express.js
-- **Database:** MySQL / PostgreSQL
-- **Version Control:** Git and GitHub
+| Technology | Purpose |
+|---|---|
+| HTML5 | Creates the structure and content of web pages. |
+| CSS3 | Provides styling, colours, layouts, fonts, animations and responsive design. |
+| JavaScript | Handles event searching, city switching, filtering and interactive functionalities. |
+| Git | Used for version control and tracking project changes. |
+| GitHub | Used for storing and managing project source code. |
+| Netlify | Used for deploying and hosting the website. |
 
-## 📂 Project Structure
+## 📂 Project File Structure
 
 ```text
-Local-Event-Festival-Aggregator/
+Bengaluru-Utsav/
 │
-├── frontend/
-├── backend/
-├── public/
-├── src/
-├── README.md
-└── package.json
+├── index.html
+│   └── Main webpage containing homepage,
+│       events, festivals, navigation and forms.
+│
+├── styles.css
+│   └── Contains styling, colours, fonts,
+│       layouts, animations and responsive design.
+│
+├── script.js
+│   └── Handles city switching, event searching,
+│       filtering and interactive features.
+│
+├── admin.html
+│   └── Administrator webpage for managing events.
+│
+├── admin.js
+│   └── Handles event approval, rejection,
+│       deletion and administrative operations.
+│
+└── README.md
+    └── Project documentation.
 ```
 
-*Note: Modify this structure according to your actual project folders.*
+## 📖 Meaning and Purpose of Each File
 
-## ⚙️ Installation and Setup
+| File Name | Description | Purpose |
+|---|---|---|
+| index.html | Main webpage | Displays the homepage, events, festivals, navigation and forms. |
+| styles.css | Cascading Style Sheets | Provides colours, fonts, layouts, animations and responsive design. |
+| script.js | JavaScript file | Handles city switching, event searching, filtering and interactive features. |
+| admin.html | Administrator webpage | Provides an interface for administrators to manage events. |
+| admin.js | Administrator JavaScript | Handles event approval, rejection, deletion and administrative operations. |
 
-Follow these steps to run the project locally.
+## ⚙️ How to Run the Project
 
-1. Clone the repository:
+1. Download or clone the project repository from GitHub.
+2. Open the project folder in Visual Studio Code.
+3. Make sure all project files are available in the same project directory.
+4. Open the `index.html` file.
+5. Run the webpage using the Live Server extension or open it directly in a web browser.
+6. Explore the different sections and functionalities of Bengaluru Utsav.
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
-```
+## 🌐 Project Deployment
 
-2. Navigate to the project folder:
+The project is deployed using **Netlify**, making the website accessible online.
 
-```bash
-cd Local-Event-Festival-Aggregator
-```
+**Live Project Link:**
 
-3. Install dependencies (if using Node.js):
-
-```bash
-npm install
-```
-
-4. Configure the required environment variables and database connection.
-
-5. Start the development server:
-
-```bash
-npm run dev
-```
-
-6. Open the local URL displayed in your terminal.
-
-*Use the actual commands specified in your project's package.json.*
+https://superlative-basbousa-03a53f.netlify.app/
 
 ## 🚀 Future Enhancements
 
-- Location-based event recommendations.
 - Online event registration and ticket booking.
-- Email and push notifications.
-- Google Maps integration.
-- Organizer event submission.
+- Google Maps integration for event locations.
+- Email notifications and event reminders.
+- User profile management.
 - Personalized event recommendations.
+- More city-wise event information.
+- Improved event submission and management features.
 
-## 🎓 Project Information
+## 🎓 Project Details
 
-**Project Title:** Local Event & Festival Information Aggregator App
-
-**Project Type:** College Academic Project
-
-**Domain:** Web Development
-
-**Purpose:** To simplify the discovery of local events and festivals through a centralized digital platform.
+| Field | Details |
+|---|---|
+| Project Title | Local Event & Festival Information Aggregator App |
+| Website Name | Bengaluru Utsav |
+| Project Domain | Web Development |
+| Project Type | Academic Engineering Project |
+| Frontend Technologies | HTML, CSS, JavaScript |
+| Deployment | Netlify |
+| Version Control | Git and GitHub |
 
 ## 👩‍💻 Contributors
 
-Developed as part of an academic project.
+Developed as part of an academic engineering project.
 
 ## 📄 License
 
@@ -115,4 +153,6 @@ This project is developed for educational purposes.
 
 ---
 
-⭐ If you find this project useful, consider giving this repository a star!
+⭐ **Bengaluru Utsav – Discover Events, Celebrate Together!**
+
+*Bringing local events and festivals closer to everyone.* ❤️
